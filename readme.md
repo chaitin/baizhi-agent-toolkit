@@ -1,5 +1,7 @@
 <h1 align="center">百智云 Agent Toolkit</h1>
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-chaitin-baizhi-agent-toolkit-6282cdbb/badge.svg)](https://www.tensorblock.co/mcp/servers/github-chaitin-baizhi-agent-toolkit-6282cdbb)
+
 <p align="center">通过 MCP 为 AI Agent 接入搜索、网页解析与结构化提取等工具能力。</p>
 
 <p align="center">
